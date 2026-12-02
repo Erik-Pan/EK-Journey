@@ -74,12 +74,23 @@ const translations = {
         "article.category": "DEVLOG / HISTORIA PERSONAL",
         "article.title": "COMIENZA UN NUEVO CAPÍTULO",
         "article.date": "27 DE OCTUBRE DE 2026",
-        "article.p1": "Mi historia con los videojuegos comenzó en la infancia, cuando me regalaron una Nintendo 64 junto a Super Mario 64. Aún recuerdo aquella primera experiencia y la emoción de descubrir un universo lleno de posibilidades. Sin saberlo, aquel regalo despertó una pasión que acabaría formando parte de mi vida y, con los años, también de mi futuro profesional. Desde entonces, los videojuegos me han acompañado a través de historias, personajes y aventuras que siguen alimentando mi imaginación.",
-        "article.p2": "En 2023 decidí dar un paso que llevaba tiempo imaginando: aprender a crear mis propios videojuegos. Después de años de formación, práctica y esfuerzo, conseguí convertirme en desarrollador. De ese camino nace EK-Journey, una web que he diseñado y programado personalmente. Aquí compartiré mis proyectos, demos para descargar, avances del desarrollo, futuros lanzamientos y algunas experiencias que forman parte de mi trayectoria.",
-        "article.p3": "Para mí, los videojuegos son mucho más que una forma de entretenimiento. Me han permitido viajar a otras épocas, descubrir el antiguo Egipto, acercarme a las Cruzadas e imaginar la Escandinavia de otros tiempos. He vivido grandes aventuras, conocido personajes inolvidables y explorado lugares que solo podían existir en la imaginación. Pero también me han enseñado, inspirado y ayudado a crecer tanto en lo personal como en lo profesional. Y, por encima de todo, me han hecho feliz.",
-        "article.p4": "Quiero seguir desarrollando mis juegos, compartiendo avances en esta web y dando forma a nuevas ideas y mecánicas, con la mirada puesta en proyectos cada vez más ambiciosos. También me gustaría ofrecer servicios de programación, depuración de código, diseño de interfaces y comportamiento de inteligencia artificial. Todo ello sin dejar de aprender: continuaré profundizando en Unity, explorando Blender y formándome para trabajar como desarrollador independiente. Queda mucho por hacer, pero tengo la ilusión y la determinación necesarias para seguir adelante.",
-        "article.p5": "EK-Journey representa el comienzo de una nueva etapa, construida con esfuerzo, creatividad y ganas de superarme. He creado este espacio para compartir mi trabajo y mi evolución como desarrollador, y me gustaría que también formaras parte de ese recorrido. Te invito a explorar mis proyectos, descargar los juegos disponibles y descubrir todo lo que está por llegar. Sé que todavía tengo mucho que aprender y mejorar, pero precisamente eso es lo que hace tan especial este camino. Gracias por visitar mi web y acompañarme en esta aventura. ¡Esto no ha hecho más que empezar!",
-        "article.ending": "¡QUE EMPIECE LA AVENTURA!",
+        "article.p1": "Érase una vez un niño que recibió como regalo una Nintendo 64 y un juego muy especial: Super Mario 64. Ese niño era yo. Lo que comenzó como una aventura de la infancia acabaría convirtiéndose en una pasión para toda la vida y, años después, en una vocación profesional.",
+        "article.p2": "Desde aquel momento, quise formar parte de un universo lleno de historias que contar, personajes inolvidables que conocer, mundos extraordinarios que explorar e infinitas posibilidades que imaginar.",
+        "article.p3": "En 2023, los videojuegos se convirtieron en algo más que una pasión: se transformaron en un objetivo profesional. Quería crear los mundos y experiencias que me habían inspirado durante toda mi vida. Después de años de estudio, programación, desafíos y aprendizaje a través de mis errores, alcancé uno de mis mayores objetivos personales: convertirme en desarrollador de videojuegos.",
+        "article.p4": "Hoy comienzo un nuevo capítulo con EK-Journey, una página web que he diseñado y desarrollado desde cero. Aquí compartiré mis proyectos de videojuegos, demos descargables, avances de desarrollo, futuros lanzamientos y experiencias a lo largo de mi trayectoria profesional.",
+        "article.p5": "Creo firmemente que los videojuegos son mucho más que entretenimiento. Son una forma de arte, una fuente de conocimiento y un lugar donde la imaginación no tiene límites. A través de los videojuegos he explorado el antiguo Egipto, vivido las Cruzadas, descubierto la Escandinavia medieval, conocido personajes inolvidables y recorrido mundos extraordinarios. Estas experiencias han influido en mi creatividad, mis intereses y en el desarrollador que aspiro a ser.",
+        "article.p6": "Mis próximos pasos se centran en tres objetivos principales:",
+        "article.p7.label": "Desarrollo de videojuegos:",
+        "article.p7": " Continuar desarrollando mis propios proyectos, experimentar con nuevas mecánicas y construir experiencias de juego cada vez más ambiciosas.",
+        "article.p8.label": "Oportunidades profesionales:",
+        "article.p8": " Colaborar con otros desarrolladores y estudios, con el objetivo de ofrecer servicios de programación de gameplay, depuración de código, diseño de interfaces de usuario y comportamiento de inteligencia artificial.",
+        "article.p9.label": "Aprendizaje continuo:",
+        "article.p9": " Perfeccionar mis habilidades con Unity y C#, explorar el modelado 3D con Blender y ampliar mis conocimientos sobre desarrollo independiente de videojuegos y trabajo freelance.",
+        "article.p10": "Todavía queda un largo camino por recorrer, con muchos desafíos, errores y lecciones por delante. Sin embargo, esta es la profesión que he elegido y el sueño que quiero perseguir con dedicación, curiosidad y determinación.",
+        "article.p11.label": "Bienvenido a EK-Journey",
+        "article.p11": ", el comienzo de lo que espero que se convierta en mi propia marca de desarrollo de videojuegos. Un viaje impulsado por la pasión, la creatividad, la ambición profesional y el crecimiento personal.",
+        "article.p12": "Explora la página web, descarga mis videojuegos y forma parte de esta aventura. Esto es solo el comienzo y todavía queda mucho por llegar.",
+        "article.ending": "¡Que comience la aventura!",
 
         "footer.subscribe": "SUSCRÍBETE",
         "footer.email": "Tu correo...",
@@ -217,12 +228,14 @@ const aboutText = new Map([
 ]);
 
 const aboutParagraphs = [
-    ["I am an independent game developer", "Soy desarrollador independiente de videojuegos y me apasiona crear mundos inmersivos, mecánicas que atrapen al jugador y experiencias que dejen huella."],
-    ["I completed a two-year game development course", "Me formé durante dos años en desarrollo de videojuegos con Unity en Deusto Formación y obtuve la certificación Unity Certified User: Programmer. Complementé mis estudios con cursos de Frogames y realicé 300 horas de prácticas en Maedcore, donde adquirí experiencia en realidad virtual y mecánicas de juego en 3D."],
-    ["My portfolio includes projects", "En mi portafolio puedes encontrar proyectos como Ethereal Ascent, Space Call y John Lemon's Haunted Jaunt. También me formé en desarrollo web a través del SEF, aprendiendo HTML, CSS y JavaScript, tecnologías que he utilizado para crear EK-Journey."],
-    ["I am currently working on new game projects", "Actualmente trabajo en nuevos proyectos de videojuegos mientras sigo ampliando mis conocimientos de programación y explorando otras áreas del desarrollo."],
-    ["Thank you for visiting", "Gracias por visitar EK-Journey. Espero que disfrutes descubriendo mis proyectos y conociendo mi trayectoria."],
-    ["It is a place where I share", "Un espacio donde comparto mis proyectos, avances y experiencias mientras sigo creciendo como desarrollador."]
+    ["I am an independent game developer from Spain", "Soy un desarrollador de videojuegos independiente de España, apasionado por los videojuegos desde la infancia, centrado en la programación de gameplay, el desarrollo de mecánicas de juego y la creación de experiencias inmersivas utilizando Unity y C#."],
+    ["I completed a two-year advanced course", "Completé una formación superior de dos años en desarrollo de videojuegos en Deusto Formación y obtuve la certificación oficial Unity Certified User: Programmer. También amplié mis conocimientos técnicos mediante cursos adicionales en Frogames y realicé 300 horas de prácticas en Maedcore, donde adquirí experiencia práctica en realidad virtual y en el desarrollo de mecánicas de juego en 3D para proyectos profesionales."],
+    ["My portfolio includes independent projects", "Mi portafolio incluye proyectos independientes como Ethereal Ascent y Space Call, así como proyectos de aprendizaje como John Lemon's Haunted Jaunt. También completé una formación en desarrollo web a través del SEF, aprendiendo HTML, CSS y JavaScript, lo que me permitió diseñar y desarrollar EK-Journey desde cero."],
+    ["Beyond programming", "Más allá de la programación, tengo un especial interés por la historia, la fantasía, la ciencia ficción y la narrativa. Estos intereses son una fuente constante de inspiración para los mundos y experiencias que deseo crear."],
+    ["I am currently developing new projects", "Actualmente estoy desarrollando nuevos proyectos mientras continúo perfeccionando mis habilidades de programación y ampliando mis conocimientos en el desarrollo de videojuegos. Estoy abierto a oportunidades profesionales, colaboraciones y nuevos desafíos dentro de la industria de los videojuegos."],
+    ["EK-Journey represents my commitment", "EK-Journey representa mi compromiso con el aprendizaje continuo, la creatividad y el crecimiento profesional."],
+    ["It is a space where I share", "Es un espacio donde comparto mi trabajo, mis ideas y mis avances como desarrollador de videojuegos."],
+    ["Thank you for visiting", "Gracias por tu visita y bienvenido a mi viaje."]
 ];
 
 const catalogText = [
@@ -274,10 +287,31 @@ function setupPage() {
         bind(".chapter-category", "article.category");
         bind(".chapter-heading h1", "article.title");
         bind(".chapter-heading time", "article.date");
+
         const paragraphs = document.querySelectorAll(".chapter-content > p:not(.chapter-ending)");
-        for (let i = 0; i < paragraphs.length && i < 5; i++) {
-            paragraphs[i].dataset.i18n = "article.p" + (i + 1);
+
+        for (let i = 0; i < paragraphs.length; i++) {
+            const paragraph = paragraphs[i];
+            const key = "article.p" + (i + 1);
+            const strong = paragraph.querySelector("strong");
+
+            if (strong) {
+                strong.dataset.i18n = key + ".label";
+
+                for (const node of paragraph.childNodes) {
+                    if (node.nodeType === Node.TEXT_NODE && node.nodeValue.trim()) {
+                        specialTextNodes.push([
+                            node,
+                            node.nodeValue,
+                            translations.es[key]
+                        ]);
+                    }
+                }
+            } else {
+                paragraph.dataset.i18n = key;
+            }
         }
+
         bind(".chapter-ending", "article.ending");
         bindText(".chapter-navigation a", "BACK TO DEVLOG", "VOLVER AL DEVLOG");
     }
